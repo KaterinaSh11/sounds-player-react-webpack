@@ -26,9 +26,11 @@ module.exports = {
     "react/react-in-jsx-scope": "off",
     "no-unused-vars": ["warn"],
     semi: ["error", "always"],
+    quotes: 'off',
     // "comma-dangle": ["error", "always-multiline"],
     "comma-dangle": "off",
     "space-before-function-paren": ["error", "never"],
     'spaced-comment': ['off'],
+    
   },
 };
