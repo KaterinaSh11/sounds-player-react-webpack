@@ -8,3 +8,60 @@
   margin: 0;
   box-sizing: border-box;
 }
+
+.app {
+  text-align: center;
+  font-family: sans-serif;
+
+  h1 {
+    margin-bottom: 20px;
+  }
+
+  .controls {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    flex-wrap: wrap;
+
+    button {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 12px;
+      cursor: pointer;
+      color: #fff;
+      font-weight: bold;
+      font-size: 16px;
+
+      background-size: cover;
+      background-position: center;
+      transition: transform 0.2s, filter 0.2s;
+
+      img {
+        width: 24px;
+        height: 24px;
+      }
+
+      &:hover {
+        transform: scale(1.05);
+        filter: brightness(1.1);
+      }
+    }
+  }
+
+  .volume {
+    margin-top: 30px;
+
+    label {
+      margin-right: 10px;
+      font-weight: bold;
+    }
+
+    input[type="range"] {
+      width: 200px;
+      vertical-align: middle;
+    }
+  }
+}
