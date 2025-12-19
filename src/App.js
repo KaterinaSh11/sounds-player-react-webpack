@@ -53,8 +53,8 @@ export const App = () => {
     document.body.style.backgroundImage = `url(${themes[key].background})`;
   };
 
-  const handleVolumeChange = (e) => {
-    const value = e.target.value;
+  const handleVolumeChange = (event) => {
+    const value = event.target.value;
     setVolume(value);
     audioRef.current.volume = value;
   };
